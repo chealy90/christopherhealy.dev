@@ -21,16 +21,19 @@ header nav ul{
     list-style: none;
 }
 
-header nav ul li {
+header nav ul li a {
     display: flex;
     justify-content: center;
     align-items: center;
     width: 150px;
     text-align: center;
     height: 100px;
+    text-decoration: none;
+    color: #F0F8FF;
+    font-size: 1.1rem;
 }
 
-header nav ul li:hover {
+header nav ul li a:hover {
     color: #004B87;  
     background-color: #F0F8FF;
     cursor: pointer;
@@ -38,14 +41,6 @@ header nav ul li:hover {
 
 
 
-a {
-    text-decoration: none;
-    color: #F0F8FF;
-    font-size: 1.1rem;
-}
 
-header nav ul li:hover a{
-    color: #004B87;  
-    background-color: #F0F8FF;
-}
+
 
