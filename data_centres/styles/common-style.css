@@ -38,7 +38,7 @@ section {
 
     
 
-    background-image: url("/data_centres/img/data_centre_cover.jpg");
+    background-image: url("../img/data_centre_cover.jpg");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
