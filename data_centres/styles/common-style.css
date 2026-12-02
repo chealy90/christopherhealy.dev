@@ -1,0 +1,192 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+main {
+    padding: 20px 50px;
+    min-height: 80vh;
+   
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;    
+    color: #002A54;
+}
+
+h3 {
+    font-size: 1.7rem;
+    color: #002A54;
+
+}
+
+section {
+    width: 90%;
+    padding-block: 50px;
+    margin: auto;
+}
+
+#splash-section {
+    width: calc(100% + 100px);
+    height: 500px;
+    margin-left: -50px;
+    margin-top: -20px;
+    padding: 0;
+
+    
+
+    background-image: url("/img/data_centre_cover.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#splash-mask {
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #F0F8FF;
+}
+
+#splash-mask h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+#splash-mask h2 {
+    color: #F0F8FF;
+    text-align: center;
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    padding: 20px;
+    margin-block: 10px;
+    
+}
+
+
+figure {
+    text-align: center;
+}
+
+figure p {
+        margin-left: 100px;
+
+}
+
+figure img {
+    width: 500px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+
+.horizontal-fig {
+    display: flex;
+    
+    
+}
+
+.horizontal-fig > div {
+    width: 50%;
+}
+
+.cta {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-top: 25px;
+}
+
+.three-panel {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.three-panel > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.three-panel h4 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #002A54;
+
+}
+
+.three-panel .m50 {
+    margin-top: 30px;
+    color: #002A54;
+}
+
+.three-panel p {
+    text-align: justify;
+}
+
+
+.blue-border {
+    border-left: 5px solid #002A54;
+}
+
+
+.two-panel {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: flex-start;
+}
+
+.two-panel div {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;   
+}
+
+.two-panel h4 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #002A54;
+
+}
+
+.two-panel .m50 {
+    margin-top: 30px;
+    color: #002A54;
+}
+
+#reference-list a {
+    color: black;
+    text-decoration: underline;
+}
+
+#reference-list li {
+    margin-block: 10px;   
+}
+
+footer {
+    width: 100%;
+    height: 100px;
+    background-color: #002A54;
+    color: #F0F8FF;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
